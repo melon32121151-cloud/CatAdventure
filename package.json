@@ -1,0 +1,13 @@
+{
+    "name": "cat-walking-game-multiplayer",
+    "version": "1.0.0",
+    "description": "LAN Multiplayer Server for Cat Walking Game",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^5.2.1",
+        "socket.io": "^4.8.3"
+    }
+}
